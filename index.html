@@ -1,43 +1,2315 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#111111">
-<title>AqMud Web Studio | Website Portfolio</title>
-<style>
-:root{--bg:#101010;--panel:#191919;--muted:#aaa;--text:#f7f4ee;--accent:#d7b887;--line:#333}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
-.wrap{width:min(1100px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:2px;text-transform:uppercase}.brand{font-weight:800;color:var(--accent)}.nav span:last-child{color:var(--muted)}
-.hero{padding:85px 0 65px;max-width:800px}.eyebrow{color:var(--accent);letter-spacing:3px;text-transform:uppercase;font-size:11px;font-weight:700}.hero h1{font-size:clamp(42px,8vw,82px);line-height:1.02;letter-spacing:-3px;margin:18px 0}.hero h1 em{font-family:Georgia,serif;color:var(--accent);font-weight:400}.hero p{color:#c3c0ba;max-width:620px;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 20px;border-radius:3px;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.4px}.primary{background:var(--accent);color:#17130e}.secondary{border:1px solid #555;color:var(--text)}
-.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:28px 0 22px}.sectionhead h2{font-size:27px;margin:0}.sectionhead p{color:var(--muted);font-size:13px;margin:0}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-4px);border-color:#8e795d}.visual{height:210px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;position:relative;overflow:hidden}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:230px;height:230px}.visual:after{width:300px;height:300px}.visual strong{font-family:Georgia,serif;font-size:clamp(25px,4vw,40px);letter-spacing:1px;z-index:1}.perfume{background:linear-gradient(135deg,#17110d,#76553b)}.cake{background:linear-gradient(135deg,#30231e,#b98d7b)}.herbal{background:linear-gradient(135deg,#12241b,#5e7653)}.tech{background:linear-gradient(135deg,#101c2d,#426080)}.fitness{background:linear-gradient(135deg,#151515,#5a4433)}.cardbody{padding:20px}.tag{font-size:10px;letter-spacing:2px;color:var(--accent);text-transform:uppercase}.card h3{font-size:21px;margin:7px 0}.card p{font-size:13px;color:var(--muted);min-height:44px;margin:0 0 17px}.link{color:var(--accent);font-size:13px;text-decoration:none;font-weight:700;border-bottom:1px solid #8f795a;padding-bottom:3px}
-.note{margin:65px 0;padding:35px;border:1px solid #554b3d;background:linear-gradient(135deg,#1e1b17,#151515);border-radius:8px}.note h2{font:34px Georgia,serif;margin:0 0 10px}.note p{color:#c6c0b6;margin:0 0 20px}.features{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.features span{border:1px solid #444;border-radius:30px;padding:7px 12px;font-size:11px;color:#d6d0c5}
-.contact{padding:35px 0 55px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.contact h2{font:32px Georgia,serif;margin:0 0 8px}.contact p{color:var(--muted);margin:0}.numbers a{display:block;color:var(--accent);text-decoration:none;font-size:19px;margin:5px 0}.footer{border-top:1px solid var(--line);padding:18px 0;color:#777;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding:60px 0 45px}.visual{height:180px}.sectionhead{display:block}.sectionhead p{margin-top:5px}.note{padding:25px}.footer{display:block}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>AqMud Web Studio | Premium Website Design &amp; Development Studio</title>
+  <meta name="description" content="AQMUD WEB STUDIO crafts custom, high-end websites and digital experiences for businesses, entrepreneurs, and personal brands. Explore selected work and request a free demo.">
+  <meta property="og:title" content="AqMud Web Studio | Premium Website Design &amp; Development Studio">
+  <meta property="og:description" content="Digital experiences, crafted to make brands unforgettable. Custom website design and development for ambitious brands.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #101010;
+      --bg-secondary: #191919;
+      --bg-elevated: #201f1d;
+      --accent: #C6A77B;
+      --accent-hover: #D8BC93;
+      --accent-soft: rgba(198, 167, 123, 0.14);
+      --text-primary: #F5F1E8;
+      --text-secondary: #A5A5A5;
+      --line: rgba(245, 241, 232, 0.1);
+      --line-gold: rgba(198, 167, 123, 0.34);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --container: min(1240px, 92vw);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      letter-spacing: 0.01em;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: var(--container);
+      margin-inline: auto;
+    }
+
+    /* ================= NAVIGATION ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(16, 16, 16, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(245, 241, 232, 0.07);
+      transition: background 0.25s var(--ease-out), border-color 0.25s var(--ease-out);
+    }
+
+    .site-header.is-scrolled {
+      background: rgba(16, 16, 16, 0.94);
+      border-bottom-color: var(--line);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      min-height: 74px;
+    }
+
+    .brand-mark {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--text-primary);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 0.2s var(--ease-out);
+    }
+
+    .brand-mark span {
+      color: var(--accent);
+    }
+
+    .brand-mark:hover {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      position: relative;
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 0.35rem 0;
+      transition: color 0.2s var(--ease-out);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: right center;
+      transition: transform 0.28s var(--ease-out);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.is-active {
+      color: var(--text-primary);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.is-active::after {
+      transform: scaleX(1);
+      transform-origin: left center;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.625rem 1.25rem;
+      min-height: 40px;
+      border: 1px solid var(--line-gold);
+      background: rgba(198, 167, 123, 0.08);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.2s var(--ease-out), color 0.2s var(--ease-out), border-color 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+    }
+
+    .nav-cta:hover {
+      background: var(--accent);
+      color: var(--bg-primary);
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .mobile-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: border-color 0.2s var(--ease-out), color 0.2s var(--ease-out);
+    }
+
+    .mobile-toggle:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: 74px 0 0 0;
+      z-index: 45;
+      background: rgba(16, 16, 16, 0.98);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 2rem 1.5rem 3rem;
+      border-top: 1px solid var(--line);
+      flex-direction: column;
+      justify-content: space-between;
+      opacity: 0;
+      transform: translateY(-10px);
+      pointer-events: none;
+      transition: opacity 0.25s var(--ease-out), transform 0.25s var(--ease-out);
+    }
+
+    .mobile-drawer.is-open {
+      display: flex;
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .mobile-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.25rem;
+    }
+
+    .mobile-nav-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 0;
+      min-height: 48px;
+      border-bottom: 1px solid var(--line);
+      text-decoration: none;
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      color: var(--text-primary);
+      transition: color 0.2s var(--ease-out), padding-left 0.2s var(--ease-out);
+    }
+
+    .mobile-nav-list a:hover {
+      color: var(--accent);
+      padding-left: 0.5rem;
+    }
+
+    .mobile-drawer-footer {
+      display: grid;
+      gap: 1rem;
+      padding-top: 1.5rem;
+    }
+
+    .mobile-drawer-phones {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.9375rem;
+      color: var(--accent);
+    }
+
+    .mobile-drawer-phones a {
+      text-decoration: none;
+    }
+
+    /* ================= BUTTONS ================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.625rem;
+      min-height: 48px;
+      padding: 0.875rem 1.75rem;
+      border-radius: 3px;
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.22s var(--ease-out), background 0.22s var(--ease-out), border-color 0.22s var(--ease-out), color 0.22s var(--ease-out);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #101010;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text-primary);
+      border-color: rgba(245, 241, 232, 0.28);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .btn svg {
+      transition: transform 0.22s var(--ease-out);
+    }
+
+    .btn:hover svg {
+      transform: translate(2px, -2px);
+    }
+
+    /* ================= SHARED SECTION HEADINGS ================= */
+    .section {
+      padding: clamp(4.5rem, 8vw, 7.5rem) 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-surface {
+      background: var(--bg-secondary);
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(2.15rem, 3.8vw, 3.35rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin: 0;
+      text-wrap: balance;
+      color: var(--text-primary);
+    }
+
+    .section-heading em {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    .section-header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 2rem;
+      margin-bottom: clamp(2.5rem, 5vw, 4rem);
+    }
+
+    .section-subcopy {
+      max-width: 34rem;
+      color: var(--text-secondary);
+      font-size: 0.96875rem;
+      margin: 0;
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero {
+      position: relative;
+      padding: clamp(3.25rem, 6vw, 5.5rem) 0 clamp(4rem, 7vw, 6rem);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(2.5rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-tagline {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--accent);
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-tagline-rule {
+      width: 2.25rem;
+      height: 1px;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.85rem, 5.4vw, 4.75rem);
+      font-weight: 500;
+      line-height: 1.03;
+      letter-spacing: -0.025em;
+      margin: 0 0 1.5rem;
+      text-wrap: balance;
+      max-width: 15ch;
+    }
+
+    .hero-title .gold-highlight {
+      color: var(--accent);
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .hero-desc {
+      max-width: 56ch;
+      color: var(--text-secondary);
+      font-size: clamp(1rem, 1.25vw, 1.125rem);
+      margin: 0 0 2.25rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .hero-disciplines {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem 1rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+    }
+
+    .hero-disciplines .sep {
+      color: var(--accent);
+    }
+
+    .hero-visual-stage {
+      position: relative;
+      perspective: 1200px;
+    }
+
+    .hero-artwork-frame {
+      position: relative;
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--bg-secondary);
+      border: 1px solid var(--line-gold);
+      aspect-ratio: 4 / 3;
+      transform-style: preserve-3d;
+      transition: transform 0.35s var(--ease-out), border-color 0.35s var(--ease-out);
+    }
+
+    .hero-artwork-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.02);
+      transition: transform 0.8s var(--ease-out);
+    }
+
+    .hero-artwork-frame:hover img {
+      transform: scale(1.06);
+    }
+
+    .hero-artwork-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16, 16, 16, 0.08) 0%, rgba(16, 16, 16, 0.52) 100%);
+      pointer-events: none;
+    }
+
+    .hero-orbit-ring {
+      position: absolute;
+      top: -1.75rem;
+      right: -1.75rem;
+      width: 11rem;
+      height: 11rem;
+      border-radius: 50%;
+      border: 1px solid rgba(198, 167, 123, 0.22);
+      pointer-events: none;
+      animation: floatSlow 9s ease-in-out infinite;
+    }
+
+    .hero-orbit-ring::after {
+      content: "";
+      position: absolute;
+      inset: 1.25rem;
+      border-radius: 50%;
+      border: 1px dashed rgba(198, 167, 123, 0.28);
+    }
+
+    .hero-caption-bar {
+      position: absolute;
+      left: 1.25rem;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.85rem 1.1rem;
+      background: rgba(16, 16, 16, 0.82);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(245, 241, 232, 0.12);
+      border-radius: 4px;
+      font-size: 0.78rem;
+      color: var(--text-primary);
+    }
+
+    .hero-caption-bar span:last-child {
+      color: var(--accent);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(8deg); }
+    }
+
+    /* ================= STUDIO INTRODUCTION ================= */
+    .intro-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: clamp(2rem, 5vw, 5rem);
+      align-items: start;
+    }
+
+    .intro-lead {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 2.75vw, 2.45rem);
+      line-height: 1.22;
+      font-weight: 400;
+      color: var(--text-primary);
+      margin: 0 0 1.5rem;
+      text-wrap: balance;
+    }
+
+    .intro-lead em {
+      color: var(--accent);
+      font-style: italic;
+    }
+
+    .intro-body {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      margin: 0 0 2rem;
+      max-width: 62ch;
+    }
+
+    .intro-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .intro-pillar strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .intro-pillar span {
+      font-size: 0.84375rem;
+      color: var(--text-secondary);
+      display: block;
+    }
+
+    /* ================= SELECTED WORK (ASYMMETRICAL EDITORIAL SHOWCASE) ================= */
+    .projects-editorial {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: clamp(1.5rem, 2.6vw, 2.5rem);
+    }
+
+    .project-card {
+      grid-column: span 6;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-secondary);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      transition: transform 0.35s var(--ease-out), border-color 0.35s var(--ease-out);
+    }
+
+    .project-card.is-featured {
+      grid-column: span 12;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+      align-items: stretch;
+    }
+
+    .project-card.is-wide {
+      grid-column: span 7;
+    }
+
+    .project-card.is-compact {
+      grid-column: span 5;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--line-gold);
+    }
+
+    .project-preview {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: #141414;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .project-card.is-featured .project-preview {
+      border-bottom: none;
+      border-right: 1px solid var(--line);
+    }
+
+    .mockup-chrome {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.65rem 1rem;
+      background: #151515;
+      border-bottom: 1px solid rgba(245, 241, 232, 0.08);
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+    }
+
+    .mockup-dots {
+      display: flex;
+      align-items: center;
+      gap: 0.375rem;
+    }
+
+    .mockup-dots span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(245, 241, 232, 0.22);
+    }
+
+    .mockup-url {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 14rem;
+    }
+
+    .project-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #141414;
+      flex: 1;
+    }
+
+    .project-card.is-featured .project-media {
+      aspect-ratio: 16 / 10;
+      min-height: 360px;
+    }
+
+    .project-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.65s var(--ease-out), filter 0.45s var(--ease-out);
+    }
+
+    .project-card:hover .project-media img {
+      transform: scale(1.045);
+    }
+
+    .project-media-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16, 16, 16, 0) 55%, rgba(16, 16, 16, 0.5) 100%);
+      pointer-events: none;
+      opacity: 0.7;
+      transition: opacity 0.35s var(--ease-out);
+    }
+
+    .project-card:hover .project-media-scrim {
+      opacity: 0.35;
+    }
+
+    .project-content {
+      padding: clamp(1.5rem, 2.5vw, 2.25rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex: 1;
+    }
+
+    .project-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.8125rem;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 0.65rem;
+    }
+
+    .project-meta .sep {
+      color: rgba(245, 241, 232, 0.28);
+    }
+
+    .project-brand {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 2.6vw, 2.35rem);
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: 0.01em;
+      margin: 0 0 0.35rem;
+      color: var(--text-primary);
+    }
+
+    .project-subtitle {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: rgba(245, 241, 232, 0.78);
+      margin: 0 0 0.9rem;
+    }
+
+    .project-desc {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .project-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .demo-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      min-height: 44px;
+      padding: 0.5rem 1.15rem;
+      border: 1px solid var(--line-gold);
+      border-radius: 3px;
+      background: rgba(198, 167, 123, 0.06);
+      color: var(--accent);
+      font-size: 0.78125rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.22s var(--ease-out), color 0.22s var(--ease-out), border-color 0.22s var(--ease-out), transform 0.22s var(--ease-out);
+    }
+
+    .demo-link:hover {
+      background: var(--accent);
+      color: var(--bg-primary);
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .demo-link svg {
+      transition: transform 0.22s var(--ease-out);
+    }
+
+    .demo-link:hover svg {
+      transform: translate(2px, -2px);
+    }
+
+    /* ================= SERVICES SECTION ================= */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .service-card {
+      background: var(--bg-primary);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+      transition: transform 0.28s var(--ease-out), border-color 0.28s var(--ease-out), background 0.28s var(--ease-out);
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--line-gold);
+      background: #141414;
+    }
+
+    .service-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--line-gold);
+      border-radius: 4px;
+      color: var(--accent);
+      background: rgba(198, 167, 123, 0.06);
+      flex-shrink: 0;
+      transition: background 0.25s var(--ease-out), color 0.25s var(--ease-out);
+    }
+
+    .service-card:hover .service-icon {
+      background: var(--accent);
+      color: var(--bg-primary);
+    }
+
+    .service-num {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 500;
+      line-height: 1.2;
+      margin: 0 0 0.5rem;
+      color: var(--text-primary);
+    }
+
+    .service-card p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* ================= WHY CHOOSE AQMUD ================= */
+    .reasons-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(2.5rem, 5vw, 5rem);
+      align-items: start;
+    }
+
+    .reasons-sticky {
+      position: sticky;
+      top: 104px;
+    }
+
+    .reasons-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem 2.25rem;
+    }
+
+    .reason-item {
+      padding: 1.5rem 0;
+      border-top: 1px solid var(--line);
+      transition: border-color 0.25s var(--ease-out);
+    }
+
+    .reason-item:hover {
+      border-top-color: var(--accent);
+    }
+
+    .reason-index {
+      display: block;
+      font-size: 0.78125rem;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 0.65rem;
+    }
+
+    .reason-item h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      font-weight: 500;
+      margin: 0 0 0.45rem;
+      color: var(--text-primary);
+    }
+
+    .reason-item p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    /* ================= PROCESS TIMELINE ================= */
+    .process-timeline {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 1.5rem;
+      padding-top: 2rem;
+    }
+
+    .process-timeline::before {
+      content: "";
+      position: absolute;
+      top: 3.15rem;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, var(--accent), rgba(198, 167, 123, 0.16));
+      z-index: 0;
+    }
+
+    .process-step {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .process-marker {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--bg-secondary);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      transition: background 0.25s var(--ease-out), color 0.25s var(--ease-out), transform 0.25s var(--ease-out);
+    }
+
+    .process-step:hover .process-marker {
+      background: var(--accent);
+      color: var(--bg-primary);
+      transform: scale(1.06);
+    }
+
+    .process-step h3 {
+      font-family: var(--font-display);
+      font-size: 1.375rem;
+      font-weight: 500;
+      line-height: 1.2;
+      margin: 0;
+      color: var(--text-primary);
+    }
+
+    .process-step p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    /* ================= DRAMATIC CTA BAND ================= */
+    .cta-statement {
+      padding: clamp(5rem, 9vw, 8.5rem) 0;
+      border-top: 1px solid var(--line);
+      background:
+        radial-gradient(60% 70% at 50% 0%, rgba(198, 167, 123, 0.12) 0%, rgba(16, 16, 16, 0) 70%),
+        var(--bg-primary);
+      text-align: center;
+    }
+
+    .cta-statement-inner {
+      max-width: 54rem;
+      margin-inline: auto;
+    }
+
+    .cta-statement h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 5.2vw, 4.5rem);
+      font-weight: 500;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.25rem;
+      text-wrap: balance;
+    }
+
+    .cta-statement h2 em {
+      color: var(--accent);
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .cta-statement p {
+      color: var(--text-secondary);
+      font-size: clamp(1rem, 1.4vw, 1.1875rem);
+      max-width: 44ch;
+      margin: 0 auto 2.25rem;
+    }
+
+    /* ================= CONTACT SECTION ================= */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2.5rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+
+    .contact-channels {
+      margin-top: 2.25rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .contact-channel-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.15rem 1.35rem;
+      background: var(--bg-primary);
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      transition: border-color 0.22s var(--ease-out);
+    }
+
+    .contact-channel-row:hover {
+      border-color: var(--line-gold);
+    }
+
+    .contact-tel {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-variant-numeric: tabular-nums;
+      transition: color 0.2s var(--ease-out);
+    }
+
+    .contact-tel:hover {
+      color: var(--accent);
+    }
+
+    .contact-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      min-height: 40px;
+      padding: 0.45rem 1rem;
+      border: 1px solid var(--line-gold);
+      border-radius: 3px;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.2s var(--ease-out), color 0.2s var(--ease-out);
+    }
+
+    .contact-wa:hover {
+      background: var(--accent);
+      color: var(--bg-primary);
+    }
+
+    .enquiry-panel {
+      background: var(--bg-primary);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: clamp(1.75rem, 3vw, 2.5rem);
+    }
+
+    .enquiry-panel h3 {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-weight: 500;
+      margin: 0 0 0.4rem;
+    }
+
+    .enquiry-panel > p {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      margin: 0 0 1.5rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .form-field.is-full {
+      grid-column: 1 / -1;
+    }
+
+    .form-field label {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      background: var(--bg-secondary);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.9375rem;
+      padding: 0.75rem 0.9rem;
+      transition: border-color 0.2s var(--ease-out);
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .form-field textarea {
+      min-height: 108px;
+      resize: vertical;
+    }
+
+    .form-actions {
+      grid-column: 1 / -1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    .form-feedback {
+      grid-column: 1 / -1;
+      font-size: 0.875rem;
+      padding: 0.85rem 1rem;
+      border-radius: 4px;
+      display: none;
+    }
+
+    .form-feedback.is-error {
+      display: block;
+      background: rgba(217, 107, 107, 0.12);
+      border: 1px solid rgba(217, 107, 107, 0.35);
+      color: #F4B8B8;
+    }
+
+    .form-feedback.is-success {
+      display: block;
+      background: rgba(198, 167, 123, 0.12);
+      border: 1px solid var(--line-gold);
+      color: var(--text-primary);
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: var(--bg-primary);
+      border-top: 1px solid var(--line);
+      padding: 4rem 0 2.5rem;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.8fr) minmax(0, 0.9fr);
+      gap: 2.5rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .footer-brand p {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      max-width: 36ch;
+      margin: 0.9rem 0 0;
+    }
+
+    .footer-col h4 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 0 0 1rem;
+      text-transform: uppercase;
+    }
+
+    .footer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .footer-list a {
+      text-decoration: none;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      transition: color 0.2s var(--ease-out);
+    }
+
+    .footer-list a:hover {
+      color: var(--text-primary);
+    }
+
+    .footer-bottom {
+      padding-top: 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8125rem;
+      color: var(--text-secondary);
+    }
+
+    /* ================= REVEAL ANIMATIONS ================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .hero-orbit-ring {
+        animation: none;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* ================= RESPONSIVE BREAKPOINTS ================= */
+    @media (max-width: 1080px) {
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .process-timeline {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+      }
+      .process-timeline::before {
+        display: none;
+      }
+      .project-card.is-featured {
+        grid-template-columns: 1fr;
+      }
+      .project-card.is-featured .project-preview {
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+      }
+      .project-card.is-wide,
+      .project-card.is-compact {
+        grid-column: span 6;
+      }
+    }
+
+    @media (max-width: 880px) {
+      .nav-links,
+      .nav-cta {
+        display: none;
+      }
+      .mobile-toggle {
+        display: inline-flex;
+      }
+      .hero-grid,
+      .intro-grid,
+      .reasons-layout,
+      .contact-grid,
+      .footer-top {
+        grid-template-columns: 1fr;
+      }
+      .reasons-sticky {
+        position: static;
+      }
+      .section-header-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .project-card,
+      .project-card.is-featured,
+      .project-card.is-wide,
+      .project-card.is-compact {
+        grid-column: span 12;
+      }
+      .project-card.is-featured .project-media {
+        min-height: 220px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-bar {
+        min-height: 64px;
+      }
+      .mobile-drawer {
+        inset: 64px 0 0 0;
+      }
+      .intro-pillars,
+      .services-grid,
+      .reasons-list,
+      .process-timeline,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions .btn,
+      .form-actions .btn {
+        width: 100%;
+      }
+      .hero-orbit-ring {
+        display: none;
+      }
+      .contact-channel-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
 </head>
-<body>
-<div class="wrap">
-<header class="nav"><div class="brand">AQMUD WEB STUDIO</div><span>Selected work · 2026</span></header>
-<section class="hero">
-<div class="eyebrow">Web design & development</div>
-<h1>Digital experiences<br><em>made for your brand.</em></h1>
-<p>I create modern, premium and mobile-friendly websites for businesses and personal brands. Explore a selection of website concepts across different industries.</p>
-<div class="actions"><a class="btn primary" href="#projects">EXPLORE MY WORK</a><a class="btn secondary" href="#contact">LET'S WORK TOGETHER</a></div>
-</section>
-<section id="projects">
-<div class="sectionhead"><h2>Selected Demo Projects</h2><p>Five concepts · Five industries</p></div>
-<div class="grid">
-<article class="card"><div class="visual perfume"><strong>MAISON QAMAR</strong></div><div class="cardbody"><div class="tag">01 / Fragrance & perfumery</div><h3>Luxury Perfumes & Itr</h3><p>An elegant online showcase for perfumes, artisanal oud and attars.</p><a class="link" href="https://maison-qamar-luxury-perfumery-artisanal-oud.ai.studio" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
-<article class="card"><div class="visual cake"><strong>MAISON VELOUR</strong></div><div class="cardbody"><div class="tag">02 / Cakes & bakery</div><h3>Luxury Cakes & Bakery</h3><p>A refined patisserie concept for bespoke cakes and premium bakery products.</p><a class="link" href="https://maison-velour-luxury-3d-patisserie-bespoke-cake-a.ai.studio" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
-<article class="card"><div class="visual herbal"><strong>SECRET NUSKHE</strong></div><div class="cardbody"><div class="tag">03 / Traditional wellness</div><h3>Traditional Nuskhas</h3><p>A product-focused concept for traditional herbal and wellness collections.</p><a class="link" href="https://secret-nuskha.netlify.app" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
-<article class="card"><div class="visual tech"><strong>TECH / EVERYDAY</strong></div><div class="cardbody"><div class="tag">04 / Electronics</div><h3>Electronics & Gadgets</h3><p>A modern catalogue concept for electronics, devices and accessories.</p><a class="link" href="https://versatile-hyacinth-637481.framer.app/" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
-<article class="card"><div class="visual fitness"><strong>KINETIXS</strong></div><div class="cardbody"><div class="tag">05 / Fitness & lifestyle</div><h3>Gym & Fitness</h3><p>A bold fitness website concept for presenting gym facilities and training.</p><a class="link" href="https://kinetixs-xgh4.vercel.app/" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
-</div>
-</section>
-<section class="note"><div class="eyebrow">Your business deserves a digital presence</div><h2>Let's build something<br>distinctive together.</h2><p>From product showcases to service websites, I can tailor the design, theme and features to your brand and business goals.</p><a class="btn primary" href="#contact">DISCUSS YOUR WEBSITE</a><div class="features"><span>Responsive design</span><span>Modern layouts</span><span>Interactive features</span><span>Customised to your brand</span></div></section>
-<section id="contact" class="contact"><div><div class="eyebrow">Have a project in mind?</div><h2>Let's talk.</h2><p>Free demo available · No cost for the demo</p></div><div class="numbers"><a href="tel:9903250514">☎ 9903250514</a><a href="tel:8296628470">☎ 8296628470</a><a href="https://wa.me/919903250514" target="_blank" rel="noopener">WhatsApp ↗</a><a href="https://wa.me/918296628470" target="_blank" rel="noopener">WhatsApp ↗</a></div></section>
-<footer class="footer"><span>© 2026 AQMUD WEB STUDIO</span><span>Designed to make your brand stand out.</span></footer>
-</div>
-</body></html>
+<body id="home">
+
+  <!-- ================= STICKY HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-bar">
+      <a href="#home" class="brand-mark">AQMUD <span>WEB STUDIO</span></a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="is-active">Home</a></li>
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="nav-cta">Let's Talk</a>
+        <button
+          type="button"
+          class="mobile-toggle"
+          id="mobileMenuBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE NAVIGATION DRAWER ================= -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="#home" data-mobile-link>Home <span>01</span></a></li>
+      <li><a href="#work" data-mobile-link>Selected Work <span>02</span></a></li>
+      <li><a href="#services" data-mobile-link>Services <span>03</span></a></li>
+      <li><a href="#about" data-mobile-link>About <span>04</span></a></li>
+      <li><a href="#contact" data-mobile-link>Contact <span>05</span></a></li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <a href="#contact" class="btn btn-primary" data-mobile-link>LET'S BUILD YOUR WEBSITE</a>
+      <div class="mobile-drawer-phones">
+        <a href="tel:9903250514">☎ 9903250514</a>
+        <a href="tel:8296628470">☎ 8296628470</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= 2. CINEMATIC HERO SECTION ================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal is-visible">
+          <div class="hero-tagline">
+            <span class="hero-tagline-rule" aria-hidden="true"></span>
+            <span>Digital experiences, crafted to make brands unforgettable.</span>
+          </div>
+
+          <h1 class="hero-title">
+            We build <span class="gold-highlight">digital experiences</span> that make brands <span class="gold-highlight">stand out.</span>
+          </h1>
+
+          <p class="hero-desc">
+            AQMUD WEB STUDIO designs and builds bespoke, responsive websites tailored to your industry — combining editorial visual hierarchy, seamless interactions, and conversion-focused architecture.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              EXPLORE OUR WORK
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">LET'S BUILD YOUR WEBSITE</a>
+          </div>
+
+          <div class="hero-disciplines" aria-label="Studio specialities">
+            <span>Custom Brand Websites</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>Mobile-First Engineering</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <span>Free Demo Before Commitment</span>
+          </div>
+        </div>
+
+        <div class="hero-visual-stage reveal is-visible">
+          <div class="hero-orbit-ring" aria-hidden="true"></div>
+          <div class="hero-artwork-frame" id="heroTiltCard">
+            <img
+              src="/src/assets/images/hero_abstract_sculpture_1797024075235.jpg"
+              alt="Abstract architectural obsidian and champagne gold 3D sculpture representing AQMUD WEB STUDIO craft"
+              referrerPolicy="no-referrer"
+            >
+            <div class="hero-artwork-scrim" aria-hidden="true"></div>
+            <div class="hero-caption-bar">
+              <span>Selected Portfolio · 2026</span>
+              <span>6 Industries Showcased</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. STUDIO INTRODUCTION ================= -->
+    <section id="about" class="section section-surface">
+      <div class="container intro-grid">
+        <div class="reveal">
+          <span class="section-kicker">01 · Studio Philosophy</span>
+          <h2 class="section-heading">Designed with precision.<br><em>Built around your brand.</em></h2>
+        </div>
+
+        <div class="reveal">
+          <p class="intro-lead">
+            AQMUD WEB STUDIO builds <em>customised digital experiences</em> for ambitious businesses, entrepreneurs, and personal brands.
+          </p>
+          <p class="intro-body">
+            Every business has its own voice, audience, and commercial objective. Rather than forcing your brand into generic templates, we craft original website concepts structured around clarity, visual authority, and effortless mobile usability — giving visitors an immediate reason to trust your name.
+          </p>
+
+          <div class="intro-pillars">
+            <div class="intro-pillar">
+              <strong>Tailored Aesthetics</strong>
+              <span>Visual direction shaped for your industry and clientele.</span>
+            </div>
+            <div class="intro-pillar">
+              <strong>Responsive Craft</strong>
+              <span>Polished layouts across mobile, tablet, and widescreen displays.</span>
+            </div>
+            <div class="intro-pillar">
+              <strong>Risk-Free Preview</strong>
+              <span>See a custom demo concept before making any commitment.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. SELECTED WORK ================= -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">02 · Selected Work</span>
+            <h2 class="section-heading">Curated digital concepts<br><em>across six industries.</em></h2>
+          </div>
+          <p class="section-subcopy">
+            Six concepts · Six industries. Explore live interactive website demonstrations built across luxury retail, wellness, electronics, fitness, and private healthcare.
+          </p>
+        </div>
+
+        <div class="projects-editorial">
+          <!-- Project 01 (Featured Full-Width Editorial Card) -->
+          <article class="project-card is-featured reveal">
+            <div class="project-preview">
+              <div class="mockup-chrome">
+                <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="mockup-url">maison-qamar.ai.studio</span>
+              </div>
+              <div class="project-media">
+                <img
+                  src="/src/assets/images/maison_qamar_oud_1797024075389.jpg"
+                  alt="MAISON QAMAR luxury perfumery and artisanal oud website concept preview"
+                  referrerPolicy="no-referrer"
+                >
+                <div class="project-media-scrim" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div>
+                <div class="project-meta">
+                  <span>01</span>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <span>Luxury Perfumes &amp; Perfumery</span>
+                </div>
+                <h3 class="project-brand">MAISON QAMAR</h3>
+                <p class="project-subtitle">Luxury Perfumes &amp; Itr</p>
+                <p class="project-desc">An elegant online showcase for perfumes, artisanal oud and attars.</p>
+              </div>
+              <div class="project-footer">
+                <a class="demo-link" href="https://maison-qamar-luxury-perfumery-artisanal-oud.ai.studio" target="_blank" rel="noopener noreferrer">
+                  VIEW LIVE DEMO
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 (Wide 7-col) -->
+          <article class="project-card is-wide reveal">
+            <div class="project-preview">
+              <div class="mockup-chrome">
+                <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="mockup-url">maison-velour.ai.studio</span>
+              </div>
+              <div class="project-media">
+                <img
+                  src="/src/assets/images/maison_velour_patisserie_1797024075464.jpg"
+                  alt="MAISON VELOUR luxury cakes and bespoke bakery website concept preview"
+                  referrerPolicy="no-referrer"
+                >
+                <div class="project-media-scrim" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div>
+                <div class="project-meta">
+                  <span>02</span>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <span>Luxury Cakes &amp; Bakery</span>
+                </div>
+                <h3 class="project-brand">MAISON VELOUR</h3>
+                <p class="project-subtitle">Luxury Cakes &amp; Bakery</p>
+                <p class="project-desc">A refined patisserie concept for bespoke cakes and premium bakery products.</p>
+              </div>
+              <div class="project-footer">
+                <a class="demo-link" href="https://maison-velour-luxury-3d-patisserie-bespoke-cake-a.ai.studio" target="_blank" rel="noopener noreferrer">
+                  VIEW LIVE DEMO
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 (Compact 5-col) -->
+          <article class="project-card is-compact reveal">
+            <div class="project-preview">
+              <div class="mockup-chrome">
+                <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="mockup-url">secret-nuskha.netlify.app</span>
+              </div>
+              <div class="project-media">
+                <img
+                  src="/secret-nuskhe.png"
+                  alt="SECRET NUSKHE traditional herbal wellness website live screenshot"
+                  referrerPolicy="no-referrer"
+                >
+                <div class="project-media-scrim" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div>
+                <div class="project-meta">
+                  <span>03</span>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <span>Traditional Herbal Wellness</span>
+                </div>
+                <h3 class="project-brand">SECRET NUSKHE</h3>
+                <p class="project-subtitle">Traditional Nuskhas</p>
+                <p class="project-desc">A product-focused concept for traditional herbal and wellness collections.</p>
+              </div>
+              <div class="project-footer">
+                <a class="demo-link" href="https://secret-nuskha.netlify.app" target="_blank" rel="noopener noreferrer">
+                  VIEW LIVE DEMO
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04 (Compact 5-col) -->
+          <article class="project-card is-compact reveal">
+            <div class="project-preview">
+              <div class="mockup-chrome">
+                <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="mockup-url">versatile-hyacinth-637481.framer.app</span>
+              </div>
+              <div class="project-media">
+                <img
+                  src="/tech-everyday.png"
+                  alt="TECH / EVERYDAY electronics and gadgets website live screenshot"
+                  referrerPolicy="no-referrer"
+                >
+                <div class="project-media-scrim" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div>
+                <div class="project-meta">
+                  <span>04</span>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <span>Electronics &amp; Gadgets</span>
+                </div>
+                <h3 class="project-brand">TECH / EVERYDAY</h3>
+                <p class="project-subtitle">Electronics &amp; Gadgets</p>
+                <p class="project-desc">A modern catalogue concept for electronics, devices and accessories.</p>
+              </div>
+              <div class="project-footer">
+                <a class="demo-link" href="https://versatile-hyacinth-637481.framer.app/" target="_blank" rel="noopener noreferrer">
+                  VIEW LIVE DEMO
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 05 (Wide 7-col) -->
+          <article class="project-card is-wide reveal">
+            <div class="project-preview">
+              <div class="mockup-chrome">
+                <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="mockup-url">kinetixs-xgh4.vercel.app</span>
+              </div>
+              <div class="project-media">
+                <img
+                  src="/kinetixs.png"
+                  alt="KINETIXS gym and fitness studio website live screenshot"
+                  referrerPolicy="no-referrer"
+                >
+                <div class="project-media-scrim" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div>
+                <div class="project-meta">
+                  <span>05</span>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <span>Gym &amp; Fitness</span>
+                </div>
+                <h3 class="project-brand">KINETIXS</h3>
+                <p class="project-subtitle">Gym &amp; Fitness</p>
+                <p class="project-desc">A bold fitness website concept for presenting gym facilities and training.</p>
+              </div>
+              <div class="project-footer">
+                <a class="demo-link" href="https://kinetixs-xgh4.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  VIEW LIVE DEMO
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 06 (Featured Full-Width Editorial Card) -->
+          <article class="project-card is-featured reveal">
+            <div class="project-preview">
+              <div class="mockup-chrome">
+                <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="mockup-url">afreen-jawaid-jwf5.vercel.app</span>
+              </div>
+              <div class="project-media">
+                <img
+                  src="/dr-afreen-jawaid.png"
+                  alt="DR. AFREEN JAWAID gynaecology and women's healthcare website live screenshot"
+                  referrerPolicy="no-referrer"
+                >
+                <div class="project-media-scrim" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div>
+                <div class="project-meta">
+                  <span>06</span>
+                  <span class="sep" aria-hidden="true">/</span>
+                  <span>Healthcare &amp; Women's Wellness</span>
+                </div>
+                <h3 class="project-brand">DR. AFREEN JAWAID</h3>
+                <p class="project-subtitle">Gynaecology &amp; Women's Healthcare</p>
+                <p class="project-desc">A premium, modern and responsive website concept for a gynaecologist, featuring doctor profile, treatments, signature programmes, animated statistics, hospital locations and appointment enquiries.</p>
+              </div>
+              <div class="project-footer">
+                <a class="demo-link" href="https://afreen-jawaid-jwf5.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  VIEW LIVE DEMO
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. SERVICES SECTION ================= -->
+    <section id="services" class="section section-surface">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">03 · Capabilities</span>
+            <h2 class="section-heading">Website services built<br><em>for modern businesses.</em></h2>
+          </div>
+          <p class="section-subcopy">
+            From brand storytelling and product catalogues to appointment booking and payment integrations, each build is tailored to real commercial workflows.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                </svg>
+              </span>
+              <span class="service-num">01</span>
+            </div>
+            <div>
+              <h3>Business Website Development</h3>
+              <p>Authoritative company websites designed to communicate credibility, services, and clear enquiry paths.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </span>
+              <span class="service-num">02</span>
+            </div>
+            <div>
+              <h3>E-commerce Website Development</h3>
+              <p>Refined digital storefronts with curated product collections, clean filtering, and smooth checkout journeys.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </span>
+              <span class="service-num">03</span>
+            </div>
+            <div>
+              <h3>Portfolio &amp; Personal Branding Websites</h3>
+              <p>Signature online presences for founders, clinicians, consultants, and creative professionals.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </span>
+              <span class="service-num">04</span>
+            </div>
+            <div>
+              <h3>Landing Page Design</h3>
+              <p>Focused campaign and product launch pages structured to turn visitor attention into direct enquiries.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 4 23 10 17 10"></polyline>
+                  <polyline points="1 20 1 14 7 14"></polyline>
+                  <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                </svg>
+              </span>
+              <span class="service-num">05</span>
+            </div>
+            <div>
+              <h3>Website Redesign</h3>
+              <p>Transforming outdated websites into crisp, modern digital flagships with stronger hierarchy and speed.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </span>
+              <span class="service-num">06</span>
+            </div>
+            <div>
+              <h3>Booking &amp; Appointment Websites</h3>
+              <p>Structured scheduling, clinic timetables, and direct booking enquiries for practices and service studios.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                  <line x1="1" y1="10" x2="23" y2="10"></line>
+                </svg>
+              </span>
+              <span class="service-num">07</span>
+            </div>
+            <div>
+              <h3>Payment Gateway Integration</h3>
+              <p>Reliable integration of online checkout flows so customers can pay smoothly and securely.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                  <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                </svg>
+              </span>
+              <span class="service-num">08</span>
+            </div>
+            <div>
+              <h3>Responsive Website Development</h3>
+              <p>Pixel-balanced engineering built for fast loading and effortless readability on phones, tablets, and desktops.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. WHY CHOOSE AQMUD WEB STUDIO ================= -->
+    <section class="section">
+      <div class="container reasons-layout">
+        <div class="reasons-sticky reveal">
+          <span class="section-kicker">04 · Why Choose AQMUD</span>
+          <h2 class="section-heading">Craftsmanship with<br><em>transparent terms.</em></h2>
+          <p class="section-subcopy" style="margin-top: 1.25rem;">
+            Every collaboration starts with understanding your brand and proving the direction upfront — before you ever commit.
+          </p>
+        </div>
+
+        <div class="reasons-list">
+          <div class="reason-item reveal">
+            <span class="reason-index">01</span>
+            <h3>Custom-Designed Websites</h3>
+            <p>Tailored layouts, typography, and colour palettes designed around your brand identity rather than recycled templates.</p>
+          </div>
+
+          <div class="reason-item reveal">
+            <span class="reason-index">02</span>
+            <h3>Mobile-First Responsive Layouts</h3>
+            <p>Engineered for thumb-friendly navigation, crisp legibility, and balanced proportions on every screen size.</p>
+          </div>
+
+          <div class="reason-item reveal">
+            <span class="reason-index">03</span>
+            <h3>Modern Animations &amp; Interactions</h3>
+            <p>Refined micro-interactions, smooth transitions, and tactile hover states that make browsing feel effortless.</p>
+          </div>
+
+          <div class="reason-item reveal">
+            <span class="reason-index">04</span>
+            <h3>Business-Focused Website Solutions</h3>
+            <p>Clear structure built to guide visitors toward calls, WhatsApp conversations, bookings, or product enquiries.</p>
+          </div>
+
+          <div class="reason-item reveal">
+            <span class="reason-index">05</span>
+            <h3>Affordable &amp; Flexible Packages</h3>
+            <p>Practical project scopes scaled to growing businesses, solo founders, clinics, and established brands alike.</p>
+          </div>
+
+          <div class="reason-item reveal">
+            <span class="reason-index">06</span>
+            <h3>Free Demo Before Commitment</h3>
+            <p>Preview a working website demo concept tailored to your business at zero cost before deciding to proceed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. MY PROCESS ================= -->
+    <section class="section section-surface">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">05 · Studio Process</span>
+            <h2 class="section-heading">From first conversation<br><em>to live launch.</em></h2>
+          </div>
+          <p class="section-subcopy">
+            A clear, collaborative five-stage workflow designed to move your website from initial idea to polished launch without friction.
+          </p>
+        </div>
+
+        <div class="process-timeline">
+          <article class="process-step reveal">
+            <div class="process-marker">01</div>
+            <h3>Understanding your business</h3>
+            <p>We review your brand, audience, offerings, and the exact action you want visitors to take.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="process-marker">02</div>
+            <h3>Planning and design</h3>
+            <p>Shaping page structure, editorial hierarchy, colour direction, and visual layout tailored to your identity.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="process-marker">03</div>
+            <h3>Website development</h3>
+            <p>Building responsive pages, interactive transitions, booking or payment flows, and clean front-end code.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="process-marker">04</div>
+            <h3>Testing and optimisation</h3>
+            <p>Verifying speed, layout precision, links, and readability across mobile, tablet, and desktop screens.</p>
+          </article>
+
+          <article class="process-step reveal">
+            <div class="process-marker">05</div>
+            <h3>Launch and delivery</h3>
+            <p>Deploying your finished website cleanly so your brand goes live ready to impress customers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. PREMIUM CALL-TO-ACTION ================= -->
+    <section class="cta-statement">
+      <div class="container cta-statement-inner reveal">
+        <span class="section-kicker">06 · Start Your Project</span>
+        <h2>Your brand deserves more than <em>an ordinary website.</em></h2>
+        <p>Let's create a digital presence that makes people remember your brand.</p>
+        <a href="#contact" class="btn btn-primary">
+          START YOUR PROJECT
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= 9. CONTACT SECTION ================= -->
+    <section id="contact" class="section section-surface">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="section-kicker">07 · Contact</span>
+          <h2 class="section-heading">Let's talk about<br><em>your website.</em></h2>
+          <p class="section-subcopy" style="margin-top: 1.15rem;">
+            Free demo available · No cost for the demo. Call directly or start a WhatsApp conversation to discuss your business and see a tailored concept.
+          </p>
+
+          <div class="contact-channels">
+            <div class="contact-channel-row">
+              <div>
+                <a class="contact-tel" href="tel:9903250514">☎ 9903250514</a>
+              </div>
+              <a class="contact-wa" href="https://wa.me/919903250514" target="_blank" rel="noopener noreferrer">
+                WhatsApp ↗
+              </a>
+            </div>
+
+            <div class="contact-channel-row">
+              <div>
+                <a class="contact-tel" href="tel:8296628470">☎ 8296628470</a>
+              </div>
+              <a class="contact-wa" href="https://wa.me/918296628470" target="_blank" rel="noopener noreferrer">
+                WhatsApp ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="enquiry-panel reveal">
+          <h3>Request a Free Demo</h3>
+          <p>Share a few details about your brand and send your brief directly via WhatsApp.</p>
+
+          <form id="enquiryForm" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="clientName">Your Name</label>
+                <input type="text" id="clientName" name="clientName" placeholder="Enter your name" required>
+              </div>
+
+              <div class="form-field">
+                <label for="brandName">Business / Brand Name</label>
+                <input type="text" id="brandName" name="brandName" placeholder="e.g. Maison Qamar" required>
+              </div>
+
+              <div class="form-field">
+                <label for="serviceType">Website Type</label>
+                <select id="serviceType" name="serviceType">
+                  <option value="Business Website Development">Business Website Development</option>
+                  <option value="E-commerce Website Development">E-commerce Website Development</option>
+                  <option value="Portfolio & Personal Branding">Portfolio &amp; Personal Branding</option>
+                  <option value="Landing Page Design">Landing Page Design</option>
+                  <option value="Website Redesign">Website Redesign</option>
+                  <option value="Booking & Appointment Website">Booking &amp; Appointment Website</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="waTarget">Preferred WhatsApp Line</label>
+                <select id="waTarget" name="waTarget">
+                  <option value="919903250514">+91 9903250514</option>
+                  <option value="918296628470">+91 8296628470</option>
+                </select>
+              </div>
+
+              <div class="form-field is-full">
+                <label for="projectNotes">Project Details</label>
+                <textarea id="projectNotes" name="projectNotes" placeholder="Tell us about your business, goals, or any style references you like..." required></textarea>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">SEND ENQUIRY ON WHATSAPP ↗</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 10. FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-mark">AQMUD <span>WEB STUDIO</span></a>
+          <p>Digital experiences, crafted to make brands unforgettable. Custom website design and development for businesses, founders, and personal brands.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#work">Selected Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Direct Contact</h4>
+          <ul class="footer-list">
+            <li><a href="tel:9903250514">☎ 9903250514</a></li>
+            <li><a href="tel:8296628470">☎ 8296628470</a></li>
+            <li><a href="https://wa.me/919903250514" target="_blank" rel="noopener noreferrer">WhatsApp (9903250514) ↗</a></li>
+            <li><a href="https://wa.me/918296628470" target="_blank" rel="noopener noreferrer">WhatsApp (8296628470) ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 AQMUD WEB STUDIO. All rights reserved.</span>
+        <span>Designed to make your brand stand out.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const header = document.getElementById('siteHeader');
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const mobileLinks = document.querySelectorAll('[data-mobile-link]');
+      const navLinks = document.querySelectorAll('.nav-links a');
+      const sections = ['home', 'about', 'work', 'services', 'contact']
+        .map(id => document.getElementById(id))
+        .filter(Boolean);
+
+      // Sticky header scroll state + active nav indicator
+      function onScroll() {
+        if (window.scrollY > 24) {
+          header.classList.add('is-scrolled');
+        } else {
+          header.classList.remove('is-scrolled');
+        }
+
+        const scrollPos = window.scrollY + 140;
+        let currentId = 'home';
+        for (const sec of sections) {
+          if (sec.offsetTop <= scrollPos) {
+            currentId = sec.id;
+          }
+        }
+        navLinks.forEach(link => {
+          const href = link.getAttribute('href');
+          link.classList.toggle('is-active', href === '#' + currentId);
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // Mobile navigation drawer
+      function setDrawer(open) {
+        mobileDrawer.classList.toggle('is-open', open);
+        mobileDrawer.setAttribute('aria-hidden', String(!open));
+        mobileBtn.setAttribute('aria-expanded', String(open));
+        mobileBtn.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+
+      mobileBtn.addEventListener('click', () => {
+        const isOpen = mobileDrawer.classList.contains('is-open');
+        setDrawer(!isOpen);
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => setDrawer(false));
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && mobileDrawer.classList.contains('is-open')) {
+          setDrawer(false);
+          mobileBtn.focus();
+        }
+      });
+
+      // Scroll-triggered reveal animations
+      const revealNodes = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+        revealNodes.forEach(node => {
+          if (!node.classList.contains('is-visible')) {
+            observer.observe(node);
+          }
+        });
+      } else {
+        revealNodes.forEach(node => node.classList.add('is-visible'));
+      }
+
+      // Subtle 3D tilt + scroll parallax on Hero Artwork (respects reduced motion)
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const tiltCard = document.getElementById('heroTiltCard');
+      if (tiltCard && !prefersReducedMotion) {
+        tiltCard.addEventListener('mousemove', (e) => {
+          const rect = tiltCard.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          tiltCard.style.transform = `rotateY(${x * 6}deg) rotateX(${-y * 6}deg)`;
+        });
+
+        tiltCard.addEventListener('mouseleave', () => {
+          tiltCard.style.transform = 'rotateY(0deg) rotateX(0deg)';
+        });
+      }
+
+      // Interactive WhatsApp project brief composer
+      const form = document.getElementById('enquiryForm');
+      const feedback = document.getElementById('formFeedback');
+
+      if (form && feedback) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('clientName').value.trim();
+          const brand = document.getElementById('brandName').value.trim();
+          const service = document.getElementById('serviceType').value;
+          const waNumber = document.getElementById('waTarget').value;
+          const notes = document.getElementById('projectNotes').value.trim();
+
+          if (!name || !brand || !notes) {
+            feedback.className = 'form-feedback is-error';
+            feedback.textContent = 'Please enter your name, brand name, and a brief note about your website project.';
+            return;
+          }
+
+          const message = [
+            `Hello AQMUD WEB STUDIO,`,
+            `Name: ${name}`,
+            `Brand: ${brand}`,
+            `Service: ${service}`,
+            `Project Details: ${notes}`
+          ].join('\n');
+
+          const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+          feedback.className = 'form-feedback is-success';
+          feedback.innerHTML = `Your project brief is ready. <a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Open WhatsApp conversation ↗</a>`;
+
+          // Open WhatsApp link safely via an anchor click (avoids window.open popup block in iframes)
+          const tempLink = document.createElement('a');
+          tempLink.href = waUrl;
+          tempLink.target = '_blank';
+          tempLink.rel = 'noopener noreferrer';
+          document.body.appendChild(tempLink);
+          tempLink.click();
+          document.body.removeChild(tempLink);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
