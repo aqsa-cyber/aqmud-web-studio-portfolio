@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>AqMud Web Studio | Website Portfolio</title>
+<style>
+:root{--bg:#101010;--panel:#191919;--muted:#aaa;--text:#f7f4ee;--accent:#d7b887;--line:#333}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.6}
+.wrap{width:min(1100px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:2px;text-transform:uppercase}.brand{font-weight:800;color:var(--accent)}.nav span:last-child{color:var(--muted)}
+.hero{padding:85px 0 65px;max-width:800px}.eyebrow{color:var(--accent);letter-spacing:3px;text-transform:uppercase;font-size:11px;font-weight:700}.hero h1{font-size:clamp(42px,8vw,82px);line-height:1.02;letter-spacing:-3px;margin:18px 0}.hero h1 em{font-family:Georgia,serif;color:var(--accent);font-weight:400}.hero p{color:#c3c0ba;max-width:620px;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 20px;border-radius:3px;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.4px}.primary{background:var(--accent);color:#17130e}.secondary{border:1px solid #555;color:var(--text)}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:28px 0 22px}.sectionhead h2{font-size:27px;margin:0}.sectionhead p{color:var(--muted);font-size:13px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-4px);border-color:#8e795d}.visual{height:210px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;position:relative;overflow:hidden}.visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:230px;height:230px}.visual:after{width:300px;height:300px}.visual strong{font-family:Georgia,serif;font-size:clamp(25px,4vw,40px);letter-spacing:1px;z-index:1}.perfume{background:linear-gradient(135deg,#17110d,#76553b)}.cake{background:linear-gradient(135deg,#30231e,#b98d7b)}.herbal{background:linear-gradient(135deg,#12241b,#5e7653)}.tech{background:linear-gradient(135deg,#101c2d,#426080)}.fitness{background:linear-gradient(135deg,#151515,#5a4433)}.cardbody{padding:20px}.tag{font-size:10px;letter-spacing:2px;color:var(--accent);text-transform:uppercase}.card h3{font-size:21px;margin:7px 0}.card p{font-size:13px;color:var(--muted);min-height:44px;margin:0 0 17px}.link{color:var(--accent);font-size:13px;text-decoration:none;font-weight:700;border-bottom:1px solid #8f795a;padding-bottom:3px}
+.note{margin:65px 0;padding:35px;border:1px solid #554b3d;background:linear-gradient(135deg,#1e1b17,#151515);border-radius:8px}.note h2{font:34px Georgia,serif;margin:0 0 10px}.note p{color:#c6c0b6;margin:0 0 20px}.features{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.features span{border:1px solid #444;border-radius:30px;padding:7px 12px;font-size:11px;color:#d6d0c5}
+.contact{padding:35px 0 55px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.contact h2{font:32px Georgia,serif;margin:0 0 8px}.contact p{color:var(--muted);margin:0}.numbers a{display:block;color:var(--accent);text-decoration:none;font-size:19px;margin:5px 0}.footer{border-top:1px solid var(--line);padding:18px 0;color:#777;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding:60px 0 45px}.visual{height:180px}.sectionhead{display:block}.sectionhead p{margin-top:5px}.note{padding:25px}.footer{display:block}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="nav"><div class="brand">AQMUD WEB STUDIO</div><span>Selected work · 2026</span></header>
+<section class="hero">
+<div class="eyebrow">Web design & development</div>
+<h1>Digital experiences<br><em>made for your brand.</em></h1>
+<p>I create modern, premium and mobile-friendly websites for businesses and personal brands. Explore a selection of website concepts across different industries.</p>
+<div class="actions"><a class="btn primary" href="#projects">EXPLORE MY WORK</a><a class="btn secondary" href="#contact">LET'S WORK TOGETHER</a></div>
+</section>
+<section id="projects">
+<div class="sectionhead"><h2>Selected Demo Projects</h2><p>Five concepts · Five industries</p></div>
+<div class="grid">
+<article class="card"><div class="visual perfume"><strong>MAISON QAMAR</strong></div><div class="cardbody"><div class="tag">01 / Fragrance & perfumery</div><h3>Luxury Perfumes & Itr</h3><p>An elegant online showcase for perfumes, artisanal oud and attars.</p><a class="link" href="https://maison-qamar-luxury-perfumery-artisanal-oud.ai.studio" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
+<article class="card"><div class="visual cake"><strong>MAISON VELOUR</strong></div><div class="cardbody"><div class="tag">02 / Cakes & bakery</div><h3>Luxury Cakes & Bakery</h3><p>A refined patisserie concept for bespoke cakes and premium bakery products.</p><a class="link" href="https://maison-velour-luxury-3d-patisserie-bespoke-cake-a.ai.studio" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
+<article class="card"><div class="visual herbal"><strong>SECRET NUSKHE</strong></div><div class="cardbody"><div class="tag">03 / Traditional wellness</div><h3>Traditional Nuskhas</h3><p>A product-focused concept for traditional herbal and wellness collections.</p><a class="link" href="https://secret-nuskha.netlify.app" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
+<article class="card"><div class="visual tech"><strong>TECH / EVERYDAY</strong></div><div class="cardbody"><div class="tag">04 / Electronics</div><h3>Electronics & Gadgets</h3><p>A modern catalogue concept for electronics, devices and accessories.</p><a class="link" href="https://versatile-hyacinth-637481.framer.app/" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
+<article class="card"><div class="visual fitness"><strong>KINETIXS</strong></div><div class="cardbody"><div class="tag">05 / Fitness & lifestyle</div><h3>Gym & Fitness</h3><p>A bold fitness website concept for presenting gym facilities and training.</p><a class="link" href="https://kinetixs-xgh4.vercel.app/" target="_blank" rel="noopener">VIEW DEMO ↗</a></div></article>
+</div>
+</section>
+<section class="note"><div class="eyebrow">Your business deserves a digital presence</div><h2>Let's build something<br>distinctive together.</h2><p>From product showcases to service websites, I can tailor the design, theme and features to your brand and business goals.</p><a class="btn primary" href="#contact">DISCUSS YOUR WEBSITE</a><div class="features"><span>Responsive design</span><span>Modern layouts</span><span>Interactive features</span><span>Customised to your brand</span></div></section>
+<section id="contact" class="contact"><div><div class="eyebrow">Have a project in mind?</div><h2>Let's talk.</h2><p>Free demo available · No cost for the demo</p></div><div class="numbers"><a href="tel:9903250514">☎ 9903250514</a><a href="tel:8296628470">☎ 8296628470</a><a href="https://wa.me/919903250514" target="_blank" rel="noopener">WhatsApp ↗</a><a href="https://wa.me/918296628470" target="_blank" rel="noopener">WhatsApp ↗</a></div></section>
+<footer class="footer"><span>© 2026 AQMUD WEB STUDIO</span><span>Designed to make your brand stand out.</span></footer>
+</div>
+</body></html>
